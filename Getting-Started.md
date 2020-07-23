@@ -40,5 +40,5 @@ You can use the following examples
 **In addition there is a problem with the joy cons stop working when using the editor as mentioned at the top of this page.**
 
 ### Other information
-In the future I plan to add an example with the correct code and try to correct the problem with the editor.
+In the future I plan to add an example with the correct code and try to fix the problem with the editor.
 Do not confuse the Controller Index input with the Index output pin inside the for each as it does not contain the correct control ID and will result in an error.
