@@ -13,41 +13,41 @@
 * [Set Joy Con Filter Coefficient](#set-joy-con-filter-coefficient)
 * [Set Joy Con Grip Mode](#set-joy-con-grip-mode)
 
-# Attach Joy Con
+## Attach Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/AttachJoyCon.png)
 
-# Connect Joy Con
+## Connect Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectJoyCon.png)
 
-# Detach Joy Con
+## Detach Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/DetachJoyCon.png)
 
-# Disconnect Joy Con
+## Disconnect Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/DisconnectJoyCon.png)
 
-# Get Attached Joy Cons
+## Get Attached Joy Cons
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetAttachedJoyCons.png)
 
-# Get Connected Joy Cons
+## Get Connected Joy Cons
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetConnectedJoyCons.png)
 
-# Get Joy Con Accelerometer
+## Get Joy Con Accelerometer
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConAccelerometer.png)
 
-# Get Joy Con Gyroscope
+## Get Joy Con Gyroscope
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConGyroscope.png)
 
-# Get Joy Con Vector
+## Get Joy Con Vector
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConVector.png)
 
-# Re Center Joy Con
+## Re Center Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ReCenterJoyCon.png)
 
-# Search for Joy Cons
+## Search for Joy Cons
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SearchForJoyCons.png)
 
-# Set Joy Con Filter Coefficient
+## Set Joy Con Filter Coefficient
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConFilterCoefficient.png)
 
-# Set Joy Con Grip Mode
+## Set Joy Con Grip Mode
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConGripMode.png)
