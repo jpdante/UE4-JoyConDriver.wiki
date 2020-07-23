@@ -1,5 +1,5 @@
 ## Available functions:
-* Attach Joy Con
+* [Attach Joy Con](#attach-joy-con)
 * Connect Joy Con
 * Detach Joy Con
 * Disconnect Joy Con
