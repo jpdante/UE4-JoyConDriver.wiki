@@ -22,13 +22,13 @@ Clone the repository and you're ready to go to the next step.
 
 ## Second step
 Now it's time to pair the joy cons with the operating system.
-
 If you experience difficulty you can follow the tutorial below.
 
 [How to connect a Nintendo Switch controller to your PC](https://www.digitaltrends.com/gaming/how-to-connect-a-nintendo-switch-controller-to-a-pc/)
 
 After pairing you will need to create code for the controls to connect to the plugin.
-You can use the following examples
+
+You can use the following examples:
 
 ### Connect and Attach
 ![Code example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectExample.png)
