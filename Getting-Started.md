@@ -44,4 +44,4 @@ You can use the following examples:
 ### Other information
 In the future I plan to add an example with the correct code and try to fix the problem with the editor.
 
-Please do not confuse the **Controller Index input with the Index output pin inside the for each** as it does not contain the correct Device ID and will result in an error.
+Please do not confuse the **Controller Index input with the Array Index output pin inside the for each** as it does not contain the correct Device ID and will result in an error.
