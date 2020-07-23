@@ -50,4 +50,4 @@
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConFilterCoefficient.png)
 
 # Set Joy Con Grip Mode
-![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConGrip Mode.png)
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConGripMode.png)
