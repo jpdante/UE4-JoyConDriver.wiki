@@ -1,17 +1,17 @@
 ## Available functions:
 * [Attach Joy Con](#attach-joy-con)
-* Connect Joy Con
-* Detach Joy Con
-* Disconnect Joy Con
-* Get Attached Joy Cons
-* Get Connected Joy Cons
-* Get Joy Con Accelerometer
-* Get Joy Con Gyroscope
-* Get Joy Con Vector
-* Re Center Joy Con
-* Search for Joy Cons
-* Set Joy Con Filter Coefficient
-* Set Joy Con Grip Mode
+* [Connect Joy Con](#connect-joy-con)
+* [Detach Joy Con](#detach-joy-con)
+* [Disconnect Joy Con](#disconnect-joy-con)
+* [Get Attached Joy Cons](#get-attached-joy-cons)
+* [Get Connected Joy Cons](#get-connected-joy-cons)
+* [Get Joy Con Accelerometer](#get-joy-con-accelerometer)
+* [Get Joy Con Gyroscope](#get-joy-con-gyroscope)
+* [Get Joy Con Vector](#get-joy-con-vector)
+* [Re Center Joy Con](#re-center-joy-con)
+* [Search for Joy Cons](#search-for-joy-cons)
+* [Set Joy Con Filter Coefficient](#set-joy-con-filter-coefficient)
+* [Set Joy Con Grip Mode](#set-joy-con-grip-mode)
 
 # Attach Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/AttachJoyCon.png)
