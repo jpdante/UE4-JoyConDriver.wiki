@@ -19,11 +19,35 @@
 # Connect Joy Con
 ![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectJoyCon.png)
 
-# Connect Joy Con
-![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectJoyCon.png)
+# Detach Joy Con
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/DetachJoyCon.png)
 
-# Connect Joy Con
-![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectJoyCon.png)
+# Disconnect Joy Con
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/DisconnectJoyCon.png)
 
-# Connect Joy Con
-![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ConnectJoyCon.png)
+# Get Attached Joy Cons
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetAttachedJoyCons.png)
+
+# Get Connected Joy Cons
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetConnectedJoyCons.png)
+
+# Get Joy Con Accelerometer
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConAccelerometer.png)
+
+# Get Joy Con Gyroscope
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConGyroscope.png)
+
+# Get Joy Con Vector
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/GetJoyConVector.png)
+
+# Re Center Joy Con
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ReCenterJoyCon.png)
+
+# Search for Joy Cons
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SearchForJoyCons.png)
+
+# Set Joy Con Filter Coefficient
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConFilterCoefficient.png)
+
+# Set Joy Con Grip Mode
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/SetJoyConGrip Mode.png)
