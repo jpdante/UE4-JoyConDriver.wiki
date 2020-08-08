@@ -5,7 +5,7 @@
 
 ## Known issues
 * Rumble is not yet supported.
-* When connecting a Joy Con in the editor it will remain connected even after the simulation/play is over and will stop working when playing again, the only solution is to detach and disconnect all Joy Cons when starting the game and connect them again.
+* When connecting a Joy Con in the editor it will remain connected even after the simulation/play is over ~~and will stop working when playing again, the only solution is to detach and disconnect all Joy Cons when starting the game and connect them again.~~ A workaround is to call the new ResumeJoyConConnection node in the BeginPlay event
 * The accelerometer, gyroscope and IMU don't seem to be updating at 60 hz.
 
 ## First step
