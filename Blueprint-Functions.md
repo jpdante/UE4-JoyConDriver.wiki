@@ -3,6 +3,7 @@
 * [Connect Joy Con](#connect-joy-con)
 * [Detach Joy Con](#detach-joy-con)
 * [Disconnect Joy Con](#disconnect-joy-con)
+* [Resume Joy Con Connection](#resume-joy-con-connection)
 * [Get Attached Joy Cons](#get-attached-joy-cons)
 * [Get Connected Joy Cons](#get-connected-joy-cons)
 * [Get Joy Con Accelerometer](#get-joy-con-accelerometer)
@@ -50,6 +51,13 @@ De-initialize control and stop sending commands to UE4.
 Closes the HID connection to the controller and de-initializes the entire controller.
 ### Input
 * `Integer` Controller Index - Can be obtained using the structure [Joy Con Information](https://github.com/jpdante/UE4-JoyConDriver/wiki/Blueprint-Structures#joy-con-information)
+### Output
+* `Bool` Success - Returns true if executed successfully.
+
+## Resume Joy Con Connection
+![Blueprint node example.](https://github.com/jpdante/UE4-JoyConDriver/blob/master/Wiki/ResumeJoyConConnection.png)
+
+Restarts the JoyCon thread since it is a `FRunnable` and is closed by Unreal when the game exits.
 ### Output
 * `Bool` Success - Returns true if executed successfully.
 
