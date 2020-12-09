@@ -4,7 +4,7 @@
 * Unreal Engine 4.25.x (It is possible that it works in previous versions)
 
 ## Known issues
-* When connecting a Joy Con in the editor it will remain connected even after the simulation/play is over ~~and will stop working when playing again, the only solution is to detach and disconnect all Joy Cons when starting the game and connect them again.~~ A workaround is to call the new ResumeJoyConConnection node in the BeginPlay event.
+* When connecting a Joy Con in the editor it will remain connected even after the simulation/play is over and will stop working when playing again, the only solution is to resume de connection with ResumeConnection node.
 
 ## First step
 ### Cloning the repository
