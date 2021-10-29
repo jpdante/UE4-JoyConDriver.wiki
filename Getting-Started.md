@@ -61,70 +61,70 @@ PrivateDependencyModuleNames.AddRange(new string[] {
 ```
 ### Importing IJoyConDriverModule
 ```cpp
-        // It is recommended to use this code within Begin Play
-	// Get JoyConDriver module
-	TArray<IJoyConDriverModule*> JoyConInputApis = IModularFeatures::Get().GetModularFeatureImplementations<IJoyConDriverModule>(IJoyConDriverModule::GetModularFeatureName());
-        IJoyConDriverModule *JoyConModule; // Add this variable to the UClass that uses the module.
-	for (IJoyConDriverModule* JoyConInputApi : JoyConInputApis) {
-		if (JoyConInputApi == nullptr) continue;
-		JoyConModule = JoyConInputApi;
-		break;
-	}
-        // ...
+// It is recommended to use this code within Begin Play
+// Get JoyConDriver module
+TArray<IJoyConDriverModule*> JoyConInputApis = IModularFeatures::Get().GetModularFeatureImplementations<IJoyConDriverModule>(IJoyConDriverModule::GetModularFeatureName());
+IJoyConDriverModule *JoyConModule; // Add this variable to the UClass that uses the module.
+for (IJoyConDriverModule* JoyConInputApi : JoyConInputApis) {
+    if (JoyConInputApi == nullptr) continue;
+    JoyConModule = JoyConInputApi;
+    break;
+}
+// ...
 ```
 ### Using IJoyConDriverModule
 #### Connect and Attach
 ```cpp
-        // ...
-	if (JoyConModule != nullptr) {
-		TArray<FJoyConInformation>* FoundControllers = JoyConModule->SearchForJoyCons();
-		bool UseImu = true; // Use accelerometer and gyroscope
-		bool UseLocalize = true;
-		float Alpha = true;
-		for (const FJoyConInformation JoyConInfo : *FoundControllers) {
-			if (JoyConInfo.IsConnected) continue;
-			int ControllerId = 0;
-			JoyConModule->ConnectJoyCon(JoyConInfo, UseImu, UseLocalize, Alpha, ControllerId);
-		}
-		TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
-		int GripIndex = 0; // Set UE4 controller index
-		for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
-			if (JoyConInfo.IsAttached) continue;
-			JoyConModule->AttachJoyCon(JoyConInfo.ControllerId, GripIndex);
-		}
-	}
-        // ...
+// ...
+if (JoyConModule != nullptr) {
+    TArray<FJoyConInformation>* FoundControllers = JoyConModule->SearchForJoyCons();
+    bool UseImu = true; // Use accelerometer and gyroscope
+    bool UseLocalize = true;
+    float Alpha = true;
+    for (const FJoyConInformation JoyConInfo : *FoundControllers) {
+        if (JoyConInfo.IsConnected) continue;
+	int ControllerId = 0;
+	JoyConModule->ConnectJoyCon(JoyConInfo, UseImu, UseLocalize, Alpha, ControllerId);
+    }
+    TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
+    int GripIndex = 0; // Set UE4 controller index
+    for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
+        if (JoyConInfo.IsAttached) continue;
+	JoyConModule->AttachJoyCon(JoyConInfo.ControllerId, GripIndex);
+    }
+}
+// ...
 ```
 
 #### Disconnect and Detach
 ```cpp
-        // ...
-	if (JoyConModule != nullptr) {
-		TArray<FJoyConInformation>* AttachedControllers = JoyConModule->GetAttachedJoyCons();
-		for (const FJoyConInformation JoyConInfo : *AttachedControllers) {
-			if (!JoyConInfo.IsAttached) continue;
-			JoyConModule->DetachJoyCon(JoyConInfo.ControllerId);
-		}
-		TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
-		for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
-			if (!JoyConInfo.IsConnected) continue;
-			JoyConModule->DisconnectJoyCon(JoyConInfo.ControllerId);
-		}
-	}
-        // ...
+// ...
+if (JoyConModule != nullptr) {
+    TArray<FJoyConInformation>* AttachedControllers = JoyConModule->GetAttachedJoyCons();
+    for (const FJoyConInformation JoyConInfo : *AttachedControllers) {
+        if (!JoyConInfo.IsAttached) continue;
+        JoyConModule->DetachJoyCon(JoyConInfo.ControllerId);
+    }
+    TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
+    for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
+        if (!JoyConInfo.IsConnected) continue;
+        JoyConModule->DisconnectJoyCon(JoyConInfo.ControllerId);
+    }
+}
+// ...
 ```
 
 #### Using Controller
 ```cpp
-        // ...
-	if (JoyConModule != nullptr) {
-	    FRotator Rotation;
-            int ControllerId = 0;
-	    if(JoyConModule->GetJoyConVector(ControllerId , Rotation)) {
-                SetActorRotation(Rotation);
-	    }
-	}
-        // ...
+// ...
+if (JoyConModule != nullptr) {
+    FRotator Rotation;
+    int ControllerId = 0;
+    if(JoyConModule->GetJoyConVector(ControllerId , Rotation)) {
+        SetActorRotation(Rotation);
+    }
+}
+// ...
 ```
 
 ### Other information
