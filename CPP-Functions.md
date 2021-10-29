@@ -13,6 +13,7 @@
 * [Search for Joy Cons](#search-for-joy-cons)
 * [Set Joy Con Filter Coefficient](#set-joy-con-filter-coefficient)
 * [Set Joy Con Grip Mode](#set-joy-con-grip-mode)
+* [Set Joy Con Rumble](#set-joy-con-rumble)
 
 ## Attach Joy Con
 ```cpp
@@ -106,6 +107,15 @@ bool SetJoyConFilterCoefficient(int ControllerId, float Coefficient)
 Sets the filter coefficient of the controller.
 
 ## Set Joy Con Grip Mode
-
+```cpp
+bool SetJoyConGripMode(int GripIndex, uint8 GripMode)
+```
 
 Sets the mode of operation of the controller.
+
+## Set Joy Con Rumble
+```cpp
+bool SetJoyConRumble(int ControllerId, float LowFrequency, float HighFrequency, float Amplitude, int Time)
+```
+
+Send rumble data to the controller.
