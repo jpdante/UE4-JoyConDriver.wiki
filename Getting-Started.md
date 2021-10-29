@@ -120,7 +120,7 @@ if (JoyConModule != nullptr) {
 if (JoyConModule != nullptr) {
     FRotator Rotation;
     int ControllerId = 0;
-    if(JoyConModule->GetJoyConVector(ControllerId , Rotation)) {
+    if (JoyConModule->GetJoyConVector(ControllerId , Rotation)) {
         SetActorRotation(Rotation);
     }
 }
