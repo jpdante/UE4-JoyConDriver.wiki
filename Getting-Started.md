@@ -73,6 +73,7 @@ PrivateDependencyModuleNames.AddRange(new string[] {
         // ...
 ```
 ### Using IJoyConDriverModule
+#### Connect and Attach
 ```cpp
         // ...
 	if (JoyConModule != nullptr) {
@@ -91,6 +92,37 @@ PrivateDependencyModuleNames.AddRange(new string[] {
 			if (JoyConInfo.IsAttached) continue;
 			JoyConModule->AttachJoyCon(JoyConInfo.ControllerId, GripIndex);
 		}
+	}
+        // ...
+```
+
+#### Disconnect and Detach
+```cpp
+        // ...
+	if (JoyConModule != nullptr) {
+		TArray<FJoyConInformation>* AttachedControllers = JoyConModule->GetAttachedJoyCons();
+		for (const FJoyConInformation JoyConInfo : *AttachedControllers) {
+			if (!JoyConInfo.IsAttached) continue;
+			JoyConModule->DetachJoyCon(JoyConInfo.ControllerId);
+		}
+		TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
+		for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
+			if (!JoyConInfo.IsConnected) continue;
+			JoyConModule->DisconnectJoyCon(JoyConInfo.ControllerId);
+		}
+	}
+        // ...
+```
+
+#### Using Controller
+```cpp
+        // ...
+	if (JoyConModule != nullptr) {
+	    FRotator Rotation;
+            int ControllerId = 0;
+	    if(JoyConModule->GetJoyConVector(ControllerId , Rotation)) {
+                SetActorRotation(Rotation);
+	    }
 	}
         // ...
 ```
