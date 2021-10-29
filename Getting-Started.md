@@ -80,7 +80,7 @@ if (JoyConModule != nullptr) {
     TArray<FJoyConInformation>* FoundControllers = JoyConModule->SearchForJoyCons();
     bool UseImu = true; // Use accelerometer and gyroscope
     bool UseLocalize = true;
-    float Alpha = 0.1f;
+    float Alpha = 0.05f;
     for (const FJoyConInformation JoyConInfo : *FoundControllers) {
         if (JoyConInfo.IsConnected) continue;
 	int ControllerId = 0;
