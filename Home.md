@@ -6,3 +6,4 @@
 ### [Blueprint Events](https://github.com/jpdante/UE4-JoyConDriver/wiki/Blueprint-Events)
 ### [Blueprint Functions](https://github.com/jpdante/UE4-JoyConDriver/wiki/Blueprint-Functions)
 ### [Blueprint Structures](https://github.com/jpdante/UE4-JoyConDriver/wiki/Blueprint-Structures)
+### [CPP Functions](https://github.com/jpdante/UE4-JoyConDriver/wiki/CPP-Functions)
