@@ -26,6 +26,8 @@ If you experience difficulty you can follow the tutorial below.
 
 After pairing you will need to create code for the controls to connect to the plugin.
 
+## 1. Using Blueprint API
+
 You can use the following examples:
 
 ### Connect and Attach
@@ -38,6 +40,60 @@ You can use the following examples:
 
 **Keep in mind that these examples are not recommended for production.**
 **In addition there is a problem with the joy cons stop working when using the editor as mentioned at the top of this page.**
+
+## Using C++ API
+### Importing modules
+Modify your `<Your Project Name>.Build.cs` as below:
+```csharp
+PublicDependencyModuleNames.AddRange(new string[] {
+    "Core",
+    "CoreUObject",
+    "Engine",
+    "InputCore",
+    // Add this as public dependency
+    "JoyConDriver"
+});
+
+PrivateDependencyModuleNames.AddRange(new string[] {
+    // Add this as private dependency
+    "InputDevice",
+});
+```
+### Importing IJoyConDriverModule
+```cpp
+        // It is recommended to use this code within Begin Play
+	// Get JoyConDriver module
+	TArray<IJoyConDriverModule*> JoyConInputApis = IModularFeatures::Get().GetModularFeatureImplementations<IJoyConDriverModule>(IJoyConDriverModule::GetModularFeatureName());
+        IJoyConDriverModule *JoyConModule; // Add this variable to the UClass that uses the module.
+	for (IJoyConDriverModule* JoyConInputApi : JoyConInputApis) {
+		if (JoyConInputApi == nullptr) continue;
+		JoyConModule = JoyConInputApi;
+		break;
+	}
+        // ...
+```
+### Using IJoyConDriverModule
+```cpp
+        // ...
+	if (JoyConModule != nullptr) {
+		TArray<FJoyConInformation>* FoundControllers = JoyConModule->SearchForJoyCons();
+		bool UseImu = true; // Use accelerometer and gyroscope
+		bool UseLocalize = true;
+		float Alpha = true;
+		for (const FJoyConInformation JoyConInfo : *FoundControllers) {
+			if (JoyConInfo.IsConnected) continue;
+			int ControllerId = 0;
+			JoyConModule->ConnectJoyCon(JoyConInfo, UseImu, UseLocalize, Alpha, ControllerId);
+		}
+		TArray<FJoyConInformation>* ConnectedControllers = JoyConModule->GetConnectedJoyCons();
+		int GripIndex = 0; // Set UE4 controller index
+		for (const FJoyConInformation JoyConInfo : *ConnectedControllers) {
+			if (JoyConInfo.IsAttached) continue;
+			JoyConModule->AttachJoyCon(JoyConInfo.ControllerId, GripIndex);
+		}
+	}
+        // ...
+```
 
 ### Other information
 In the future I plan to add an example with the correct code and try to fix the problem with the editor.
