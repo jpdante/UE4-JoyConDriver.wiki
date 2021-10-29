@@ -43,7 +43,7 @@ You can use the following examples:
 
 ## Using C++ API
 ### Importing modules
-Modify your `<Your Project Name>.Build.cs` as below:
+Modify your `<Project Name>.Build.cs` as below:
 ```csharp
 PublicDependencyModuleNames.AddRange(new string[] {
     "Core",
